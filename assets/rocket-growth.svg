@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+    <!-- Large Complex Rocket -->
+    <path d="M50 10 L70 40 L70 80 L50 75 L30 80 L30 40 Z" fill="#ff9999" stroke="black" stroke-width="2"/>
+    <rect x="45" y="30" width="10" height="40" fill="#fff" stroke="black" stroke-width="1"/>
+    <path d="M30 80 L20 90" stroke="black" stroke-width="2"/>
+    <path d="M70 80 L80 90" stroke="black" stroke-width="2"/>
+    <path d="M40 80 L40 95" stroke="black" stroke-width="2"/>
+    <path d="M60 80 L60 95" stroke="black" stroke-width="2"/>
+    <!-- Smoke -->
+    <path d="M10 85 Q 30 70 50 90 Q 70 70 90 85" fill="none" stroke="black" stroke-width="1"/>
+</svg>

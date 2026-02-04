@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 50">
+    <g transform="translate(10, 10) scale(0.8)">
+        <path d="M15 25 L5 20 L15 15 L25 20 L15 25 Z" fill="#000"/>
+        <path d="M15 32 L5 27 L6 26 L15 30.5 L24 26 L25 27 L15 32 Z" fill="#000"/>
+        <path d="M15 39 L5 34 L6 33 L15 37.5 L24 33 L25 34 L15 39 Z" fill="#000"/>
+    </g>
+    <text x="85" y="32" text-anchor="middle" font-family="sans-serif" font-weight="900" font-size="28" fill="#000">Buffer</text>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+    <!-- Small Rocket -->
+    <path d="M50 20 L60 40 L60 70 L50 65 L40 70 L40 40 Z" fill="#ffdcdc" stroke="black" stroke-width="2"/>
+    <path d="M50 20 L50 65" stroke="black" stroke-width="1"/>
+    <path d="M40 70 L35 80" stroke="black" stroke-width="2"/>
+    <path d="M60 70 L65 80" stroke="black" stroke-width="2"/>
+    <path d="M20 85 Q 50 75 80 85" fill="none" stroke="black" stroke-width="1" stroke-dasharray="2 2"/>
+</svg>

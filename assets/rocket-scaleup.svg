@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+    <!-- Medium Rocket -->
+    <path d="M50 15 L65 40 L65 75 L50 70 L35 75 L35 40 Z" fill="#f4b4b4" stroke="black" stroke-width="2"/>
+    <circle cx="50" cy="40" r="5" fill="white" stroke="black" stroke-width="1"/>
+    <path d="M35 75 L30 85" stroke="black" stroke-width="2"/>
+    <path d="M65 75 L70 85" stroke="black" stroke-width="2"/>
+    <path d="M50 70 L50 85" stroke="black" stroke-width="2"/>
+    <!-- Clouds/Smoke -->
+    <path d="M20 80 Q 30 70 40 85 Q 50 60 60 85 Q 70 70 80 80" fill="none" stroke="black" stroke-width="1"/>
+</svg>

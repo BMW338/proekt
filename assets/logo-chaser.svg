@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 50">
+    <path d="M10,5 L150,5" stroke="#000" stroke-width="3" stroke-linecap="square"/>
+    <path d="M10,45 L150,45" stroke="#000" stroke-width="3" stroke-linecap="square"/>
+    <text x="80" y="33" text-anchor="middle" font-family="Impact, Charcoal, sans-serif" font-size="34" letter-spacing="2" fill="#000">CHASER</text>
+</svg>
